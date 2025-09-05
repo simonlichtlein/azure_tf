@@ -1,14 +1,8 @@
 FROM ubuntu:22.04
 
-# update and install sudo
+# update and install tools
 RUN apt-get update && \
-    apt-get -y install sudo
-
-# install basic tools
-RUN apt-get update && \
-    apt-get install -y \
-    curl \
-    unzip
+    apt-get -y install sudo curl unzip
 
 # install azure cli
 RUN curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash

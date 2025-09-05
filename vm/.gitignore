@@ -1,0 +1,7 @@
+.terraform
+.terraform.lock.hcl
+terraform.tfvars
+tfplan
+id_rsa
+.terraform.tfstate.lock.info
+terraform.tfstate.backup
